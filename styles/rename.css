@@ -1,0 +1,20 @@
+input.air-name-edit {
+  position:fixed;z-index:20000;box-sizing:border-box;min-width:0;max-width:none;
+  padding:0 5px;margin:0;font:inherit;line-height:1.2;letter-spacing:normal;
+  color:var(--bright);background:var(--panel);border:1.5px solid var(--purple);
+  outline:none;border-radius:6px;box-shadow:0 3px 14px #0003;
+  user-select:text;pointer-events:auto;cursor:text
+}
+input.air-name-edit:focus {border-color:var(--purple);outline:none;box-shadow:0 0 0 2px color-mix(in srgb,var(--purple) 20%,transparent),0 3px 14px #0003}
+input.air-name-edit::selection {background:color-mix(in srgb,var(--purple) 36%,transparent);color:inherit}
+
+.layer-pick .name,.node .card-head .card-title,.node .air-canvas-name,.arrow-svg text.arrow-label{cursor:text}
+.node .air-canvas-name{
+  position:absolute;bottom:calc(100% + 5px);left:0;max-width:max(100%,115px);
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:20px;
+  font-size:13px;font-weight:500;color:var(--bright);background:var(--panel);
+  border-radius:5px;padding:1px 6px;visibility:hidden;z-index:3
+}
+.node:is(:hover,.selected)>.air-canvas-name{visibility:visible}
+.arrow-svg text.arrow-label{pointer-events:visiblePainted}
+

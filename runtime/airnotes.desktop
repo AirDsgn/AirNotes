@@ -1,0 +1,21 @@
+[Desktop Entry]
+Version=1.1
+Type=Application
+Name=AirNotes
+GenericName=Notes, boards and video editor
+GenericName[ru]=Доски, заметки и монтаж видео
+Comment=Open AirNotes in your default browser
+Comment[ru]=Открыть AirNotes в браузере по умолчанию
+Exec=/usr/bin/airnotes
+Icon=airnotes
+Terminal=false
+StartupNotify=false
+Categories=Office;ProjectManagement;
+Keywords=boards;notes;video;audio;editor;
+Keywords[ru]=доски;заметки;видео;аудио;монтаж;
+Actions=Stop;
+
+[Desktop Action Stop]
+Name=Stop AirNotes server
+Name[ru]=Остановить сервер AirNotes
+Exec=/usr/bin/airnotes --stop

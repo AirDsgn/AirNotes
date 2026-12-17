@@ -1,0 +1,23 @@
+.art-export,.art-export>label,.tool-file-stem{display:grid;min-width:0;gap:8px}
+.art-export{gap:16px}
+.art-export select,.tool-file-stem input{min-width:0;max-width:100%;width:100%;box-sizing:border-box}
+.art-actions{display:flex;flex-wrap:wrap;gap:8px}
+.art-actions>button{flex:auto;justify-content:center;min-height:38px;display:inline-flex;align-items:center;gap:8px}
+.art-time{display:flex;align-items:center;flex-wrap:wrap;gap:18px}
+.art-time label{display:flex;gap:8px;align-items:center}
+.art-time select{width:auto}
+.art-export .hint{margin:0;line-height:1.55}
+.art-status{overflow-wrap:anywhere;font-size:13px;color:var(--bright)}
+.tool-file-stem{font-size:13px;text-align:left;color:var(--bright);margin:14px 0}
+.tool-file-stem input{font-size:14px}
+.art-export [hidden],.tool-sound[hidden]{display:none!important}
+.tool-formats .tool-format:last-child:nth-child(odd){grid-column:1/-1}
+
+
+#modal .art-time{align-items:flex-end}
+#modal .art-time label:first-child{display:grid;gap:6px;min-width:140px}
+#modal .art-time label:last-child{display:flex;align-items:center;gap:8px;min-height:36px;margin:0}
+#modal .art-time input[type=checkbox]{width:17px;height:17px;margin:0}
+#modal .cut-layout.to-gif :is(#cutBudgetRow,#engineAdvice,#cutParams label:has(#cutVrate,#cutArate,#cutFps),label:has(#cutGain,#cutAudio)){display:none!important}
+#modal .cut-layout.to-gif #cutResult{overflow-wrap:anywhere}
+
